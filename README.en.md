@@ -1,3 +1,4 @@
+[🇰🇷 한국어](README.md)
 # Psychological Tendency Prediction AI Hackathon
 
 > Dacon | Binary Classification | Metric: AUC | **Final Score: 0.78182**
